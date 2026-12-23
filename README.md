@@ -1,6 +1,8 @@
 # Are Language Models Converging on Shared Structures?
 
 *Poster, Brock AI Day 2026 · James R. A. Henry, Computer Science (Undergraduate), Brock University*
+
+**Accepted and presented.** (Recorded 2026-12-23 17:05 UTC.)
 *jh13nt@brocku.ca · jamesrahenry@henrynet.ca*
 
 **[Download the poster (A1 PDF, 3 MB)](poster.pdf)**
